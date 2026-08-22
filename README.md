@@ -68,7 +68,7 @@ The best result was achieved using 150 components. Increasing the number to 200 
 - pandas
 - Matplotlib
 - scikit-learn
-- Jupyter Notebook / Google Colab
+- Google Colab
 
 ## How to Run
 
